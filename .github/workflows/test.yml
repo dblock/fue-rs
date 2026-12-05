@@ -25,9 +25,9 @@ jobs:
         entry:
           # The minimum Rust builds fue; tests need newer Rust for their dependencies.
           - { rust: '1.85', os: ubuntu-latest, check: build }
-          - { rust: '1.100.0', os: ubuntu-latest, check: test }
-          - { rust: '1.100.0', os: macos-latest, check: test }
-          - { rust: '1.100.0', os: windows-latest, check: test }
+          - { rust: '1.100.1', os: ubuntu-latest, check: test }
+          - { rust: '1.100.1', os: macos-latest, check: test }
+          - { rust: '1.100.1', os: windows-latest, check: test }
     steps:
       - uses: actions/checkout@v7
         with:
@@ -53,7 +53,7 @@ jobs:
       - name: Set Up Rust
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
       - name: Cache Dependencies
         uses: Swatinem/rust-cache@v2
         with:
@@ -71,7 +71,7 @@ jobs:
       - name: Set Up Rust
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
           components: llvm-tools-preview
       - name: Cache Dependencies
         uses: Swatinem/rust-cache@v2

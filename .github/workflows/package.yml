@@ -26,7 +26,7 @@ jobs:
       - name: Set Up Rust
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: 1.100.0
+          toolchain: 1.100.1
       - name: Cache Dependencies
         uses: Swatinem/rust-cache@v2
       - name: Build Crate
