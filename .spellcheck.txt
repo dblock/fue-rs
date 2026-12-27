@@ -3,6 +3,7 @@ APIs
 CHANGELOG
 CLI
 Changelog
+Dependabot
 defunkt
 Dylint
 GraphQL
@@ -13,6 +14,7 @@ OpenSSL
 PRs
 README
 SHA
+SHAs
 SVG
 checksums
 commit's

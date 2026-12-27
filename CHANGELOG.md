@@ -4,6 +4,7 @@
 
 - [#19](https://github.com/dblock/fue-rs/pull/19): Show fue at work in an animated demo at the top of the README - [@dblock](https://github.com/dblock).
 - [#20](https://github.com/dblock/fue-rs/pull/20): Update dependencies, Rust to 1.100.1, and `rumdl` to 0.3.10 - [@dblock](https://github.com/dblock).
+- [#21](https://github.com/dblock/fue-rs/pull/21): Pin GitHub Actions to commit SHAs, and have Dependabot update them, including rust-crate-release, in one pull request - [@dblock](https://github.com/dblock).
 - Your contribution here.
 
 ## 0.1.2 (2026/11/24)
