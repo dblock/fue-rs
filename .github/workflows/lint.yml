@@ -43,7 +43,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Run rumdl
-        uses: rvben/rumdl@77222b8817202baa27de547c45cc8bc4b3dd0518 # v0.3.10
+        uses: rvben/rumdl@fd5cb6dbca46cf91637c55567dbda6bfcdc20b06 # v0.4.4
         with:
           version: 0.3.10
 
